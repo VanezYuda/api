@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": "6fff",
+      "title": "Baggy",
+      "description": "sangat nyaman di pakai dan dingin bahannya",
+      "price": 70000,
+      "stock": 5,
+      "category": "Fashion",
+      "rating": "4",
+      "image": "https://i.pinimg.com/1200x/58/cc/0a/58cc0ade2ec3f8c6c3a1f583997e0524.jpg"
+    },
+    {
+      "id": "7a12",
+      "title": "Kaos Boxy",
+      "description": "agdfhaljkdh",
+      "price": 50000,
+      "stock": 50,
+      "category": "Fashion",
+      "rating": "5",
+      "image": "https://i.pinimg.com/736x/fb/dd/e7/fbdde71b4e72cc3e4ad80a83cbd8804d.jpg"
+    },
+    {
+      "id": "33e1",
+      "title": "Jeans",
+      "description": "asljhdfajds",
+      "price": 100000,
+      "stock": 200,
+      "category": "Fashion",
+      "rating": "5",
+      "image": "https://i.pinimg.com/736x/5a/de/96/5ade96330c320e738d52d1547018a9d1.jpg"
+    },
+    {
+      "id": "b87d",
+      "title": "Kalung",
+      "description": "hadsjkhfakdh",
+      "price": 12000,
+      "stock": 1000,
+      "category": "Aksesoris",
+      "rating": "4.5",
+      "image": "https://i.pinimg.com/736x/f5/e6/bc/f5e6bcbad650b3fae117d3e469a419b4.jpg"
+    },
+    {
+      "id": "ca83",
+      "title": "Sepatu Nike",
+      "description": "abhdsf,nbalbd",
+      "price": 550000,
+      "stock": 50,
+      "category": "Fashion",
+      "rating": "4.2",
+      "image": "https://i.pinimg.com/736x/2a/a7/c7/2aa7c7e82c010f005c6af68d0affbfeb.jpg"
+    },
+    {
+      "id": "5465",
+      "title": "Rolex",
+      "description": "Jam sangat gengsi",
+      "price": 2000000,
+      "stock": 20,
+      "category": "Aksesoris",
+      "rating": 5,
+      "image": "https://i.pinimg.com/736x/23/87/c0/2387c04dcdb57e7af3cfe0dd2ed17c40.jpg"
+    },
+    {
+      "id": "636c",
+      "title": "apapn",
+      "description": "jadkhads",
+      "price": 20000,
+      "stock": 200,
+      "category": "Gaming",
+      "rating": 4,
+      "image": "https://i.pinimg.com/736x/ca/13/93/ca1393457ac5c9e78eec283fec92ad20.jpg"
+    },
+    {
+      "id": "b088",
+      "title": "PC4",
+      "description": "lkdhaokhasdfbljasbjf",
+      "price": 5000000,
+      "stock": 20,
+      "category": "Gaming",
+      "rating": 4.5,
+      "image": "https://i.pinimg.com/736x/1f/70/d8/1f70d8b0f1c7e0280caa3fa1df22c2b0.jpg"
+    }
+  ]
+}
